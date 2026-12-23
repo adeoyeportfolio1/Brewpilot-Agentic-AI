@@ -56,3 +56,9 @@ The system proves its own value through **evaluation metrics** (touchless rate, 
 | **Evaluation** | Custom golden test set, LLM-as-judge, confusion matrix |
 
 ## 📁 Project Structure
+
+## Copyright and usage
+
+Copyright (c) 2026 ADEOYE. All rights reserved.
+
+No part of this project may be copied, reproduced, redistributed, sublicensed, sold, modified, or used to create derivative works without prior written permission from the copyright holder.
